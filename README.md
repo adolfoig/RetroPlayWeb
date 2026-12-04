@@ -1,2 +1,2 @@
 # RetroPlayWeb
-Página web de la aplicación movil RetroPlay
+Página web de RetroPlay

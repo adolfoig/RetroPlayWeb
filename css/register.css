@@ -1,0 +1,11 @@
+@import url('auth-common.css');
+
+/* --- EXCLUSIVO DE REGISTRO: AJUSTE DE ANCHO DE LA TARJETA --- */
+.auth-container,
+.contenedor-autenticacion {
+    max-width: 460px;
+}
+
+.auth-btn {
+    margin-top: 0.5rem;
+}
